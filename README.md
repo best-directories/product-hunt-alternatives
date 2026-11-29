@@ -141,6 +141,7 @@ Evergreen listings that people browse when comparing tools.
 - [NoCodeList](https://nocodelist.co/) - Tools and products built with no-code.
 - [Crunchbase](https://www.crunchbase.com/) - Company profile that investors and journalists look up.
 - [Wellfound](https://wellfound.com/) - Startup profile and hiring, formerly AngelList Talent.
+- [Startup Buffer](https://startupbuffer.com/) - Directory of startups by market and country, with an alternatives page for each listing.
 
 ---
 
