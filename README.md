@@ -122,6 +122,7 @@ Evergreen listings that people browse when comparing tools.
 - [Futurepedia](https://www.futurepedia.io/) - AI tools directory with categories and guides.
 - [Toolify](https://www.toolify.ai/) - AI tools directory with traffic rankings.
 - [Dang.ai](https://dang.ai/) - Curated AI tools directory.
+- [Stepthrough AI Tools Directory](https://ynteractive.com/content/ai-tools) - Reviewed directory of AI tools for work, grouped by task, with free submissions for makers.
 
 ## 🤖 AI agent and MCP directories
 
