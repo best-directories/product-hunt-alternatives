@@ -115,6 +115,7 @@ Evergreen listings that people browse when comparing tools.
 - [SaaSworthy](https://www.saasworthy.com/) - SaaS discovery and comparison.
 - [SoftwareSuggest](https://www.softwaresuggest.com/) - Software reviews and recommendations.
 - [StackShare](https://stackshare.io/) - Developer tools and the stacks that use them.
+- [LaunchMention](https://launchmention.com/) - A software directory where people compare products by task and founders can submit their own tools.
 
 ## 🧠 AI tool directories
 
