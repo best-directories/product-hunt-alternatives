@@ -113,6 +113,7 @@ Evergreen listings that people browse when comparing tools.
 - [Capterra](https://www.capterra.com/) - Software reviews and comparisons for businesses.
 - [GetApp](https://www.getapp.com/) - Business software directory with reviews.
 - [SaaSworthy](https://www.saasworthy.com/) - SaaS discovery and comparison.
+- [Tool Index](https://toolindex.net/) - Curated directory of AI tools, SaaS and developer software, for makers with a live product.
 - [SoftwareSuggest](https://www.softwaresuggest.com/) - Software reviews and recommendations.
 - [StackShare](https://stackshare.io/) - Developer tools and the stacks that use them.
 
