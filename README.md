@@ -75,6 +75,7 @@ Curated directory of the agentic AI ecosystem: AI agents, MCP servers and agent 
 Daily or weekly launch boards, the closest thing to Product Hunt.
 
 - [Product Hunt](https://www.producthunt.com/) - The original daily launch board. Big audience, strong competition.
+- [RankInPublic](https://rankinpublic.xyz/agents) - Curated SaaS & web product directory and weekly tournament launchpad (DR 55) with a public keyless Agent API (`/api/agent/submit`, `/llms.txt`).
 - ⭐ [Nick Launches](https://nicklaunches.com/?ref=best-directories) - Weekly launches for makers, with a permanent listing and backlink.
 - ⭐ [SaaSCity](https://saascity.io/?ref=best-directories) - Launch your SaaS as a building on an interactive city map.
 - [BetaList](https://betalist.com/) - Early-stage startups looking for their first users.
