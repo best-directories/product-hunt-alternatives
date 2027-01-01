@@ -108,6 +108,7 @@ Evergreen listings that people browse when comparing tools.
 
 - ⭐ [SaaSCity](https://saascity.io/?ref=best-directories) - Permanent page and dofollow backlink for every listed SaaS.
 - [SaaSHub](https://www.saashub.com/) - Software alternatives and reviews.
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs.
 - [AlternativeTo](https://alternativeto.net/) - List your product as an alternative to well-known software.
 - [G2](https://www.g2.com/) - The largest B2B software review site.
 - [Capterra](https://www.capterra.com/) - Software reviews and comparisons for businesses.
